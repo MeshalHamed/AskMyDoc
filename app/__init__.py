@@ -1,0 +1,1 @@
+"""AskMyDoc FastAPI application package."""
